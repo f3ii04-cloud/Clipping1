@@ -17,7 +17,7 @@ import feedparser
 import requests
 import trafilatura
 
-from validacion import combinar_semaforo, construir_payload, validar_guion
+from validacion.py import combinar_semaforo, construir_payload, validar_guion
 
 
 # ============================================================
